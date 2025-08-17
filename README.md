@@ -73,3 +73,17 @@ ws.onmessage = (msg) => console.log(msg.data);
 * Unlike username/password login, this is **lightweight** and perfect for LAN devices.
 
 ---
+---
+
+</br>
+</br>
+
+<div style="display: flex; align-items: center; gap: 10px;" align="center">
+  
+# ⭐ Project 01 [**`click`**](https://github.com/akashdip2001/LAN-Token-Chat) ⭐
+</div>
+
+</br>
+</br>
+
+---
